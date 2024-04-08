@@ -1,0 +1,22 @@
+# Addon Suite: A World of Warcraft Addon
+
+
+## Settings: General
+
+### Dependencies
+
+In the General Settings tab where a user selects the addon to enable/disable, when I hover over the AddOn, show the dependencies on hover.
+
+Alternative #1: Indicate that the addon is not loaded by text color (i.e. red)
+Alternative #2: Indicate which addon or addons in the case of multi-dependency, which addons were not enabled by text color (i.e. orange)
+
+Example (refer to screenshot below):
+Given the following addons installed with multi dependency:
+
+Bagnon_Scrap (depends on Bagnon and Scrap)
+BagBrother
+Bagnon (depends on BagBrother)
+Scrap
+With Scrap and Bagnon_Scrap initially checked, the text color of Bagnon_Scrap is red (1 on the screenshot below), indicating to the user that this addon is not loadable. When I hover over Bagnon_Scrap, the tooltip will show Scrap as selected (white color) (2) and Bag Brother in orange (3). In addition the "Dependency disabled" message is also displayed (4).
+
+![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/8653c58d-e871-4c03-bea8-158a4220a8ca)

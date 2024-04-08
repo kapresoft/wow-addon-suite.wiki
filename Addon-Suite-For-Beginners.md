@@ -1,5 +1,8 @@
 # Addon Suite: A World of Warcraft Addon
 
+## Minimap Icon Actions
+
+![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/285eee12-ffdb-4aef-938b-18abd54bfec4)
 
 ## Settings: General
 

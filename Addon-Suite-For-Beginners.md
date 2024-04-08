@@ -1,6 +1,15 @@
 # Addon Suite: A World of Warcraft Addon
 
-## Minimap Icon Actions
+## Minimap
+
+### Minimap Icon for Quick Profile Switching and Configuration Access
+
+A minimap icon is available for quick access, allowing users to effortlessly switch between their favorite profiles and open the addon's configuration settings directly from the minimap.
+&nbsp;
+
+### Synchronizing with the selected profile
+
+When the addons configured for the selected profile is out of sync..
 
 ![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/285eee12-ffdb-4aef-938b-18abd54bfec4)
 

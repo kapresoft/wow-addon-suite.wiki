@@ -7,7 +7,7 @@
 A minimap icon is available for quick access, allowing users to effortlessly switch between their favorite profiles and open the addon's configuration settings directly from the minimap.
 &nbsp;
 
-![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/29bfe431-4c78-40ad-a1d4-fdee6dec5948)
+![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/52aa3f13-cc0f-46ef-8014-a938c14673d9)
 
 ### Synchronizing with the selected profile
 

@@ -11,7 +11,7 @@ A minimap icon is available for quick access, allowing users to effortlessly swi
 
 ### Synchronizing with the selected profile
 
-When the addons configured for the selected profile is out of sync..
+The **Addon Suite** addon manager enhances your UI experience with a dynamic minimap icon feature. When the addons configured for your selected profile are out of sync, the icon adopts a reddish hue to signal the discrepancy. For a hassle-free synchronization and UI reload, simply ALT-LEFT-Click on the minimap icon. This quick-fix functionality is conveniently detailed in the tooltip that appears upon hovering over the icon, ensuring you're always in perfect sync with a single click.
 
 ![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/285eee12-ffdb-4aef-938b-18abd54bfec4)
 
@@ -35,4 +35,4 @@ With Scrap and Bagnon_Scrap initially checked, the text color of Bagnon_Scrap is
 
 ![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/8653c58d-e871-4c03-bea8-158a4220a8ca)
 
-Leverage AceConfig for streamlined and user-friendly management of addon settings within the "Addon Suite" addon manager. This feature offers an effortless way to create, switch between, and manage various configuration profiles. It intelligently handles addon dependencies, ensuring users are aware of the interconnections between addons. A distinctive color indicator alerts users when an addon cannot be loaded due to a dependency issue, such as a required addon being disabled. Additionally, detailed tooltips provide valuable insights into each addon, including information about its dependencies and the status (enabled or disabled) of those dependencies, offering users a comprehensive overview and control over their addon environment.
+Leverage AceConfig for streamlined and user-friendly management of addon settings within the **Addon Suite** addon manager. This feature offers an effortless way to create, switch between, and manage various configuration profiles. It intelligently handles addon dependencies, ensuring users are aware of the interconnections between addons. A distinctive color indicator alerts users when an addon cannot be loaded due to a dependency issue, such as a required addon being disabled. Additionally, detailed tooltips provide valuable insights into each addon, including information about its dependencies and the status (enabled or disabled) of those dependencies, offering users a comprehensive overview and control over their addon environment.

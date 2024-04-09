@@ -36,3 +36,8 @@ With Scrap and Bagnon_Scrap initially checked, the text color of Bagnon_Scrap is
 ![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/8653c58d-e871-4c03-bea8-158a4220a8ca)
 
 Leverage AceConfig for streamlined and user-friendly management of addon settings within the **Addon Suite** addon manager. This feature offers an effortless way to create, switch between, and manage various configuration profiles. It intelligently handles addon dependencies, ensuring users are aware of the interconnections between addons. A distinctive color indicator alerts users when an addon cannot be loaded due to a dependency issue, such as a required addon being disabled. Additionally, detailed tooltips provide valuable insights into each addon, including information about its dependencies and the status (enabled or disabled) of those dependencies, offering users a comprehensive overview and control over their addon environment.
+
+## Settings: Minimap
+
+![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/cf392a95-fefb-44b1-9186-85a4ce20d70c)
+

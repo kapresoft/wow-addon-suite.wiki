@@ -39,13 +39,15 @@ Leverage AceConfig for streamlined and user-friendly management of addon setting
 
 ## Settings: Minimap
 
+Enable users to mark certain profiles as favorites at the character level, enhancing the profile switch menu's usability by filtering favorites for quick access via the minimap icon.
+
 ![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/cf392a95-fefb-44b1-9186-85a4ce20d70c)
+x
+![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/474d28cb-0f90-4777-8137-3c99f66dbdf6)
 
-## Settings: Titan Panel Support
+### Profile Sync Status Indicator
 
-Certainly! Here’s a concise Wiki topic paragraph for the "Settings: Titan Panel Support" section of your WoW addon "Addon Suite":
-
----
+The **Profile Sync Status Indicator** settings in Addon Suite (no. 1 on image) is designed to promptly notify users of any synchronization discrepancies among selected addons. When there is a mismatch due to changes, the minimap icon changes to a red suite icon (no. 2 on the image), serving as a visual alert. Additionally, when integrated with Titan Panel, this feature displays the number of out-of-sync addons directly on the panel, allowing users to quickly gauge the extent of the sync issues without navigating away from their game interface (no. 3 on image). This ensures that users can efficiently manage and rectify any discrepancies in addon configurations, maintaining smooth and error-free operation.
 
 ## Settings: Titan Panel Support
 

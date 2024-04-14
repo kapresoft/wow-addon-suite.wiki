@@ -15,7 +15,7 @@ The tooltip in Addon Suite provides detailed "out of sync information," alerting
 
 The **Addon Suite** addon manager enhances your UI experience with a dynamic minimap icon feature. When the addons configured for your selected profile are out of sync, the icon adopts a reddish hue to signal the discrepancy. For a hassle-free synchronization and UI reload, simply ALT-LEFT-Click on the minimap icon. This quick-fix functionality is conveniently detailed in the tooltip that appears upon hovering over the icon, ensuring you're always in perfect sync with a single click.
 
-![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/285eee12-ffdb-4aef-938b-18abd54bfec4)
+![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/6ba06e6f-0f49-40d9-b51b-44fc9b6d3e56)
 
 ## Settings: General
 

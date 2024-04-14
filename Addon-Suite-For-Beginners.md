@@ -39,10 +39,11 @@ Leverage AceConfig for streamlined and user-friendly management of addon setting
 
 ## Settings: Minimap
 
+
+### Favorite Profiles
+
 Enable users to mark certain profiles as favorites at the character level, enhancing the profile switch menu's usability by filtering favorites for quick access via the minimap icon.
 
-![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/cf392a95-fefb-44b1-9186-85a4ce20d70c)
-x
 ![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/474d28cb-0f90-4777-8137-3c99f66dbdf6)
 
 ### Profile Sync Status Indicator

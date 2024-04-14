@@ -41,3 +41,14 @@ Leverage AceConfig for streamlined and user-friendly management of addon setting
 
 ![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/cf392a95-fefb-44b1-9186-85a4ce20d70c)
 
+## Settings: Titan Panel Support
+
+Certainly! Here’s a concise Wiki topic paragraph for the "Settings: Titan Panel Support" section of your WoW addon "Addon Suite":
+
+---
+
+## Settings: Titan Panel Support
+
+Addon Suite offers enhanced functionality when integrated with Titan Panel. By default, the addon’s minimap icon is automatically hidden when it's displayed on Titan Panel (Item 1 on Image) to reduce screen clutter. This setting **Hide Minimap Icon When Added to TitanPanel** can be toggled on or off according to user preference (Item 2 on Image). Additionally, when Addon Suite detects that the configurations of its component addons are out of sync while displayed in Titan Panel, it provides a visual alert by changing the icon color to red and displaying a text status. This feature ensures that users are immediately aware of any discrepancies in addon settings, enhancing overall management and user experience.
+
+![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/bde08a5f-2238-4b0f-882b-0236d2effff0)

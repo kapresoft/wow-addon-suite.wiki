@@ -4,7 +4,7 @@
 
 ### Minimap Icon for Quick Profile Switching and Configuration Access
 
-A minimap icon is available for quick access, allowing users to effortlessly switch between their favorite profiles and open the addon's configuration settings directly from the minimap.
+A minimap icon is available for quick access (no 1 on image), allowing users to effortlessly switch between their favorite profiles (no 2 on image) and open the addon's configuration settings directly from the minimap.  The image below shows the minimap icon for **Addon Suite** and when integrated into **Titan Panel**.
 &nbsp;
 
 ![image](https://github.com/kapresoft/wow-addon-suite/assets/1599306/8b079a58-2a65-4168-af9a-08f0d1d6732c)
